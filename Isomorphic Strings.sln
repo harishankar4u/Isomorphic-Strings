@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Isomorphic Strings", "Isomorphic Strings\Isomorphic Strings.csproj", "{CF15357A-E36D-4A2F-94FC-3356FF7D9E0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF15357A-E36D-4A2F-94FC-3356FF7D9E0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF15357A-E36D-4A2F-94FC-3356FF7D9E0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF15357A-E36D-4A2F-94FC-3356FF7D9E0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF15357A-E36D-4A2F-94FC-3356FF7D9E0D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41CC8E57-AF35-4EE3-A688-86AC4A47F418}
+	EndGlobalSection
+EndGlobal
